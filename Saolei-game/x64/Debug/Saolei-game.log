@@ -1,0 +1,5 @@
+﻿  game.cpp
+E:\C CODE\26.7.24\Saolei-game\game.cpp(94,16): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  test.cpp
+  正在生成代码...
+  Saolei-game.vcxproj -> E:\C CODE\26.7.24\Saolei-game\x64\Debug\Saolei-game.exe

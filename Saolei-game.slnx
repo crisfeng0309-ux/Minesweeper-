@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Saolei-game.vcxproj" Id="f8e13df0-e643-4947-abb8-7566bb7d246f" />
+</Solution>
