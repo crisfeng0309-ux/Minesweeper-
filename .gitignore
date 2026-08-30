@@ -1,7 +1,18 @@
-*.exe
-*.o
+# Visual Studio 缓存和编译产物
+.vs/
+x64/
+Debug/
+Release/
 *.obj
-*.out
+*.exe
+*.pdb
+*.tlog
+*.enc
+*.idb
+*.suo
+*.user
+
+# 临时文件
 *.tmp
 *.log
 .vscode/

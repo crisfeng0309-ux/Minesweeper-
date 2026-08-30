@@ -33,7 +33,11 @@ int main()
 	{
 		menu();
 		printf("请选择：");
-		scanf("%d", &input);
+		char line[64];
+		if (fgets(line, sizeof(line), stdin) != NULL)
+			sscanf(line, "%d", &input);
+		else
+			break;  //输入流结束，退出游戏
 		switch(input)
 		{
 		case 1:
